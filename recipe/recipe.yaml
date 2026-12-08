@@ -59,7 +59,7 @@ outputs:
       noarch: generic
     requirements:
       run:
-        - ${{ pin_subpackage("jupyterlab_server", upper_bound="x.x.x") }}
+        - ${{ pin_subpackage("jupyterlab_server", exact=True) }}
         - openapi-core >=0.19,<0.24
         - ruamel.yaml
     tests:
@@ -76,8 +76,7 @@ outputs:
         requirements:
           run:
             - ipykernel
-            - openapi-core >=0.18,<0.19
-            - openapi-spec-validator >=0.6.0,<0.8.0
+            - openapi-spec-validator >=0.7.1,<0.9.0
             - pytest >=7.0,<8
             - pytest-console-scripts
             - pytest-cov <7
